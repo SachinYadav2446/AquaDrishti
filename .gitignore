@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+App/node_modules/
+.npm/
+.expo/
+App/.expo/
+dist/
+web-build/
+
+# Python / Django
+*.pyc
+__pycache__/
+*/__pycache__/
+venv/
+Backend/venv/
+.venv/
+Backend/.venv/
+*.sqlite3
+Backend/db.sqlite3
+Backend/data/*.jsonl
+*.log
+
+# Environment & Secret variables
+.env
+.env.local
+.env.*.local
+
+# IDE & OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/
