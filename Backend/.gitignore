@@ -1,0 +1,37 @@
+# Django-specific files
+*.log
+*.pot
+*.pyc
+__pycache__/
+local_settings.py
+db.sqlite3
+db.sqlite3-wal
+db.sqlite3-shm
+media/
+static/
+
+# Virtual Environment
+.env
+venv/
+.venv/
+env/
+
+# IDE and Editor-specific files
+.idea/
+.vscode/
+*.swp
+*~
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Other common files
+.coverage
+.tox/
+.eggs/
+# Downloaded India-WRIS extracts (regenerate with scripts/fetch_wris.py)
+data/*.jsonl
+
+# collectstatic output
+staticfiles/
